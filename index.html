@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas Bootstrap</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- GRID -->
+<div class="container mt-4">
+    <h3>Bootstrap Grid</h3>
+    <div class="row">
+        <div class="col-12 col-md-8 bg-primary text-white p-3">Kolom 8</div>
+        <div class="col-12 col-md-4 bg-success text-white p-3">Kolom 4</div>
+    </div>
+</div>
+
+<!-- TABLE -->
+<div class="container mt-4">
+    <h3>Bootstrap Table</h3>
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <th scope="col">No</th>
+                <th scope="col">Nama Lengkap</th>
+                <th scope="col">Asal Kota</th>
+                <th scope="col">Umur</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Budi Rojadi</td>
+                <td>Semarang</td>
+                <td>35</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Yulia Santi</td>
+                <td>Bekasi</td>
+                <td>32</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>Fahri Abdullah</td>
+                <td>Medan</td>
+                <td>38</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- IMAGE -->
+<div class="container mt-4">
+    <h3>Bootstrap Image</h3>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="WhatsApp Image 2026-04-03 at 23.54.33.jpeg" class="img-thumbnail w-100">
+        </div>
+        <div class="col-md-6">
+            <img src="WhatsApp Image 2026-04-04 at 00.01.26.jpeg" class="img-fluid w-100">
+        </div>
+    </div>
+</div>
+
+<!-- BUTTON -->
+<div class="container mt-4">
+    <h3>Bootstrap Button</h3>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-info">Info</button>
+    <button class="btn btn-warning">Warning</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-link">Link</button>
+</div>
+
+<!-- FORM -->
+<div class="container mt-4">
+    <h3>Bootstrap Form</h3>
+    <form>
+        <div class="row mb-3">
+            <label class="col-sm-2 col-form-label">Username</label>
+            <div class="col-sm-10">
+                <input type="text" class="form-control" placeholder="Enter username">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-2 col-form-label">Password</label>
+            <div class="col-sm-10">
+                <input type="password" class="form-control" placeholder="Enter password">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-10 offset-sm-2">
+                <button type="submit" class="btn btn-success">Submit</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
